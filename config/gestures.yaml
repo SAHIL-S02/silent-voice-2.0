@@ -1,0 +1,16 @@
+gestures:
+  - id: 0
+    name: hello
+    key: h
+
+  - id: 1
+    name: no
+    key: n
+
+  - id: 2
+    name: thank_you
+    key: t
+
+  - id: 3
+    name: yes
+    key: y

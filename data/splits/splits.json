@@ -1,0 +1,19 @@
+{
+    "train": [
+        "data\\datasets\\hello\\sequence_0000.npy",
+        "data\\datasets\\hello\\sequence_00000.npy",
+        "data\\datasets\\hello\\sequence_0001.npy",
+        "data\\datasets\\hello\\sequence_0002.npy",
+        "data\\datasets\\no\\sequence_0000.npy",
+        "data\\datasets\\no\\sequence_0001.npy",
+        "data\\datasets\\no\\sequence_0002.npy",
+        "data\\datasets\\thank_you\\sequence_0000.npy",
+        "data\\datasets\\thank_you\\sequence_0001.npy",
+        "data\\datasets\\thank_you\\sequence_0002.npy",
+        "data\\datasets\\yes\\sequence_0000.npy",
+        "data\\datasets\\yes\\sequence_0001.npy",
+        "data\\datasets\\yes\\sequence_0002.npy"
+    ],
+    "validation": [],
+    "test": []
+}

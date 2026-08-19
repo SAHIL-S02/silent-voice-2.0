@@ -1,0 +1,2 @@
+sequence_id,label,file,frames,features
+0,hello,data\datasets\hello\sequence_00000.npy,30,126
